@@ -66,7 +66,7 @@ export function Footer() {
             © 2026 Roseace. All Rights Reserved.{" "}
             <span>
               {" "}
-              | Website designed by <a href="http://biztorch.com">BizTorch</a>
+              | Website designed by <a href="http://corefinity.tech">Corefinity Tech</a>
             </span>
           </span>
           <a className="round" href="#top" aria-label="Back to top">
