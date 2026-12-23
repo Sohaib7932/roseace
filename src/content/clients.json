@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Eni",
+    "src": "/images/clients/eni.webp",
+    "url": "https://www.eni.com/en-IT/home.html"
+  },
+  {
+    "name": "Election Commission of Pakistan",
+    "src": "/images/clients/ecp.webp",
+    "url": "https://www.ecp.gov.pk/"
+  },
+  {
+    "name": "Fatima Group",
+    "src": "/images/clients/fatima-group.webp",
+    "url": "https://www.fatima-group.com/"
+  },
+  {
+    "name": "Lafarge Cement",
+    "src": "/images/clients/lafarge-cement.webp",
+    "url": "https://www.lafargeholcim.com/lafarge-sells-its-cement-operations-pakistan-a-total-enterprise-value-329-musd"
+  },
+  {
+    "name": "Lotte Pakistan PTA Ltd",
+    "src": "/images/clients/lotte-pakistan.webp",
+    "url": "https://www.lottechem.pk/"
+  },
+  {
+    "name": "Fauji Cement Company Limited",
+    "src": "/images/clients/fauji-cement.webp",
+    "url": "https://fccl.com.pk/en/"
+  },
+  {
+    "name": "Aga Khan University",
+    "src": "/images/clients/aku.webp",
+    "url": "https://www.aku.edu/Pages/home.aspx"
+  },
+  {
+    "name": "Engro",
+    "src": "/images/clients/engro.webp",
+    "url": "https://www.engro.com/"
+  },
+  {
+    "name": "International Power",
+    "src": "/images/clients/international-power.webp",
+    "url": "https://www.engie.com/en/investors/partnership-agreement-international-power-gdf-suez-energie-international/partnership-agreement-international-power-gdf-suez-energie-international"
+  },
+  {
+    "name": "MOL Group",
+    "src": "/images/clients/mol-logo.webp",
+    "url": "https://molgroup.info/en"
+  }
+]

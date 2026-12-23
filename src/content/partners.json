@@ -1,0 +1,340 @@
+{
+  "icon-life-saver": {
+    "name": "Icon LifeSaver",
+    "url": "https://iconlifesaver.com/?v=d71bdd22c8bb",
+    "blocks": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Manufactured in the UK, LifeSaver® products are portable water purification devices that are pressurised with a built in hand pump. This air pressure forces water through the approximately 15 nanometre (0.015 micron) hollow fibre membrane pores of an ultra filtration cartridge and out through the exit nozzle, which essentially provides a physical barrier against viruses, bacteria and cysts. No chemicals or electrical power is required.",
+          "This, combined with LifeSaver® unique and patented ‘failsafe’ technology, ensures that the product stops working when the filter needs to be changed, protecting the user – delivers a product range that is unmatched.",
+          "LifeSaver water filters meet an adaption of NSF Protocol 231 based on recommendations of the U.S. Environmental Protection Agency (EPA) at minimum. LifeSaver purifiers filter bacteria to a minimum of Log 6 (99.9999%), Viruses to a minimum of Log 4 (99.99%) and Cysts to a minimum of Log 3 (99.9%).",
+          "LifeSaver filtration technology will purify unreliable municipal water supplies, rainwater, water taken directly from lakes, rivers, ponds, and even muddy puddles, allowing you to make thousands of litres / gallons of clean safe water."
+        ]
+      },
+      {
+        "heading": "Product range:",
+        "paragraphs": [
+          "There is a wide range of products available to choose from. These include bottles, jerrycans, cube, emergency response products and large-scale water purifiers.",
+          "Lifesaver Bottle, Jerrycan, Cube, C1, C2",
+          "Roseace aims to distribute LifeSaver® products to rural areas where people do not have access to clean drinking water and are forced to use contaminated water resulting in water borne diseases. In Pakistan majority of the children die from contaminated water borne diseases.",
+          "Roseace feels a social responsibility to provide communities with clean drinking water and requests your support in this initiative"
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/lifesaver-liberty-logo-master-rgb-lr-e1621673415870.webp",
+      "/images/products/ls1.webp",
+      "/images/products/ls2.webp",
+      "/images/products/ls3.webp",
+      "/images/products/ls4-4.webp",
+      "/images/products/ls4.webp",
+      "/images/products/ls5.webp"
+    ],
+    "groups": []
+  },
+  "cross-match-technologies": {
+    "name": "Cross Match Technologies",
+    "url": "https://www.hidglobal.com/crossmatch",
+    "blocks": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "Cross Match Technologies, Inc. is a leading provider of high-quality interoperable biometric identity management systems, applications and services. Our global presence combines innovative products and services with a continuing dedication to customer support and social responsibility. Founded in 1996, the company's offerings include a wide range of multimodal biometric solutions, which are used to capture and process the unique physiological characteristics of individuals to verify their identities—protecting and securing people, property and privacy.",
+          "Current offerings include:",
+          [
+            "Fingerprint and palm scanners",
+            "Facial capture software",
+            "Iris capture devices",
+            "Multimodal jump kits",
+            "Document readers",
+            "Enterprise and application software, and related services."
+          ],
+          "With more than 10,000 customers worldwide in a variety of vertical markets including national and local governments, law enforcement, transportation, critical infrastructure, financial services, education, healthcare and other commercial enterprises, Cross Match products are installed in over 80 countries."
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/fp1.webp",
+      "/images/products/fp2.webp"
+    ],
+    "groups": [
+      {
+        "title": "Fingerprint Scanners:",
+        "products": [
+          {
+            "name": "Guardian",
+            "src": "/images/products/guardian.webp"
+          },
+          {
+            "name": "Patrol Id",
+            "src": "/images/products/patrol.webp"
+          },
+          {
+            "name": "Guardian IP",
+            "src": "/images/products/guardian-ip.webp"
+          },
+          {
+            "name": "Guardian FW,USB",
+            "src": "/images/products/guardian-fw.webp"
+          }
+        ]
+      },
+      {
+        "title": "Finger & Palm Scanners:",
+        "products": [
+          {
+            "name": "L Scan 500P",
+            "src": "/images/products/l-scan-500p.webp"
+          },
+          {
+            "name": "L Scan 1000PX",
+            "src": "/images/products/l-scan1000px.webp"
+          }
+        ]
+      },
+      {
+        "title": "Mobile Biometric Devices:",
+        "products": [
+          {
+            "name": "Seek 2",
+            "src": "/images/products/seek-2.webp"
+          },
+          {
+            "name": "Verifier Mw",
+            "src": "/images/products/verifier-mw.webp"
+          }
+        ]
+      },
+      {
+        "title": "Multimodal Field Solutions:",
+        "products": [
+          {
+            "name": "Seek 2",
+            "src": "/images/products/seek-2.webp"
+          },
+          {
+            "name": "Guardian Jumpkit",
+            "src": "/images/products/guardian-jumpkit.webp"
+          }
+        ]
+      },
+      {
+        "title": "Iris Capture:",
+        "products": [
+          {
+            "name": "I Scan 2",
+            "src": "/images/products/i-scan2.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "pradotec": {
+    "name": "Pradotec",
+    "url": "https://www.asmag.com/pradotec-global.co",
+    "blocks": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "One of PRADOTEC’s many key expertise is in the development of devices for security, identification micro payment and authentication solutions. We are able to adeptly integrate various features into a single terminal, including applications for smart card reader, barcode reader, biometric fingerprint reader, and many others for a seamless integration to our clients’ solutions.",
+          "In addition to the multi-feature attribute of PRADOTEC’s hardware, its versatility is reflected in its ability to be deployed in many different industries for various usages. This advantage, together with the portability of PRADOTEC’s terminal, has made it ideal to be deployed in the fields of person registration or enrollment, ticketing inspection, as well as identity verification. Because security, identification, authentication, and electronic payment solutions are an essential part of many organisations, PRADOTEC’s terminals can be used in any industry that requires such applications.",
+          "PRADOTEC’s hardware are high-performance devices that are compact and lightweight. They enable the implementation of feature applications in a mobile environment."
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/pd-1.webp"
+    ],
+    "groups": [
+      {
+        "title": "Mobile Terminal",
+        "products": [
+          {
+            "name": "HIT Series",
+            "src": "/images/products/hit-series.webp"
+          },
+          {
+            "name": "HPT 600",
+            "src": "/images/products/hpt-600.webp"
+          },
+          {
+            "name": "HRT Series",
+            "src": "/images/products/hrt-series.webp"
+          }
+        ]
+      },
+      {
+        "title": "Desktop Devices:",
+        "products": [
+          {
+            "name": "DPS 100",
+            "src": "/images/products/dps-100.webp"
+          },
+          {
+            "name": "DPS 500",
+            "src": "/images/products/dps500.webp"
+          },
+          {
+            "name": "BCR 300C",
+            "src": "/images/products/bcr-300c.webp"
+          },
+          {
+            "name": "BCR 200BT",
+            "src": "/images/products/bcr-200bt.webp"
+          },
+          {
+            "name": "BCR 200DTP",
+            "src": "/images/products/bcr-200dtp.webp"
+          }
+        ]
+      },
+      {
+        "title": "Transportation Devices",
+        "products": [
+          {
+            "name": "MTM 1000",
+            "src": "/images/products/mtm1000.webp"
+          }
+        ]
+      },
+      {
+        "title": "Kiosk / Autogate",
+        "products": [
+          {
+            "name": "Automatic Gate Machine",
+            "src": "/images/products/automatic-gate-machine.webp"
+          },
+          {
+            "name": "Ticket Office Machine",
+            "src": "/images/products/ticket-office-machine.webp"
+          },
+          {
+            "name": "Ticket Vending Machine",
+            "src": "/images/products/ticket-vending-machine.webp"
+          },
+          {
+            "name": "Multi-purpose Kiosk",
+            "src": "/images/products/multi-purpose-kiosk.webp"
+          }
+        ]
+      },
+      {
+        "title": "Mobile Enrollment Unit",
+        "products": [
+          {
+            "name": "Mobile Enrollment Unit",
+            "src": "/images/products/mobile-enrollment-unit.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "rs-components": {
+    "name": "RS Components",
+    "url": "https://int.rsdelivers.com/",
+    "blocks": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "RS Components is the world's leading high service distributor of electronics and maintenance products.",
+          "We offer more than 550,000 products, sourced from 2,500 leading suppliers; which include electronics, automation and control, test and measurement, electrical and mechanical components.",
+          "From humble beginnings to the global company we are today, we’ve been on an incredible journey, but the best is yet to come. Today, we are a global omni-channel solutions partner for industrial customers and suppliers who are involved in designing, building or maintaining industrial equipment and facilities. We aim to offer our customers unrivalled choice of product technologies, solve problems with innovative solutions and deliver a world-class customer experience. We stock more than 500,000 industrial and electronic products, sourced from over 2,500 leading suppliers and provide a wide range of value-added solutions to over one million customers."
+        ]
+      },
+      {
+        "heading": "Our Purpose",
+        "paragraphs": [
+          "Our purpose is ‘making amazing happen’. We plan to inspire a more sustainable world through education and innovative solutions that improve lives.Through a range of projects and activities we’re supporting the engineers of today and tomorrow, ensuring that they have all they require – from a broad product range to a number of core services that help to add real value to our customers.",
+          "Our most recent campaign, “By Your Side” helps to demonstrate our unrivalled focus on the customer and their needs across the design, build and maintain lifecycle. We’ve collated key products and industry themes with a laser focus on addressing customer problems and offering solutions to help them save time and money."
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/rs-components.webp",
+      "/images/products/qu.webp",
+      "/images/products/1.webp",
+      "/images/products/2.webp",
+      "/images/products/3.webp"
+    ],
+    "groups": []
+  },
+  "microbit": {
+    "name": "Micro:bit",
+    "url": "https://microbit.org",
+    "blocks": [
+      {
+        "heading": "“Inspire every child to create their best digital future”",
+        "paragraphs": [
+          "The Micro:bit Educational Foundation is a UK-based not for profit organisation. We were established with the support of our founding members (including the BBC) in September 2016 to secure a legacy for the original BBC Make It Digital project in which a million micro:bits were given to UK school children. We became fully operational on 18th October 2016, and our mission guides us to support exceptional educational programmes across the globe."
+        ]
+      },
+      {
+        "heading": "Inspiring children",
+        "paragraphs": [
+          "We enable and inspire all children to participate in the digital world, with particular focus on girls and those from disadvantaged groups"
+        ]
+      },
+      {
+        "heading": "Making easy & effective learning",
+        "paragraphs": [
+          "We make micro:bit the easiest and most effective learning tool for digital skills and creativity"
+        ]
+      },
+      {
+        "heading": "Collaborating with educators",
+        "paragraphs": [
+          "We work in collaboration with educators to create and curate exceptional curriculum materials, training programmes and resources"
+        ]
+      },
+      {
+        "heading": "Support communities of educators and partners",
+        "paragraphs": [
+          "We build and support communities of educators and partners to remove the barriers to learning digital skills"
+        ]
+      },
+      {
+        "heading": "Our values",
+        "paragraphs": [
+          "These are the values that inform everything we do. They enable us, as a small organisation, to do amazing things and have more impact by creating partnerships all over the world:",
+          "\"Trust-Partnership-Simplicity-Passion\"",
+          "Roseace has taken up the task, with the help of “Micro:bit Educational Foundation”, to help children shape the world around them by using computational thinking and technology to unlock their creative potential and enhance their life choices in the 21st century."
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/bbc1.webp",
+      "/images/products/bbc2.webp",
+      "/images/products/bbc-si.webp"
+    ],
+    "groups": []
+  },
+  "4d-systems-pty-ltd": {
+    "name": "4D Systems Pty Ltd",
+    "url": "https://4dsystems.com.au/",
+    "blocks": [
+      {
+        "heading": "",
+        "paragraphs": [
+          "4D Systems Pty Ltd is a global leader in the research, development and manufacture of intelligent graphics solutions, offering customers unique, innovative, and cost effective yet market leading modules and graphics processors, catering for a range of applications and industries.",
+          "Established in 1990, our extensive experience allows us to transform concepts and ideas into cutting edge hardware and software products, capable of exceeding demands and expectations of our customers.",
+          "4D Systems designs, develops and manufactures intelligent graphics solutions using the latest OLED (organic light-emitting diode) and LCD (liquid-crystal display) technology available, with custom graphics processors that enable both stand alone and host dependant solutions, suitable for a very wide range of applications and projects.",
+          "Our engineering team consists of seasoned electronic and software engineers, who work in close partnership with ISO 9001 certified production factories under our stringent Quality Assurance practices and procedures, enabling us to develop and deliver market leading solutions to our customers, to the up-most quality.",
+          "With headquarters in Sydney Australia, 4D Systems has strategically partnered with numerous distributors across the globe, to effectively distribute our unique technology to the ever changing and expanding market."
+        ]
+      },
+      {
+        "heading": "Our Mission",
+        "paragraphs": [
+          "Our Mission is simple. To provide superior, state-of-the-art, commercially-ready embedded graphics solutions that fulfil our vision of exceeding customers’ expectations through design, manufacturing and world-class customer support of our core technology."
+        ]
+      }
+    ],
+    "photos": [
+      "/images/products/4d-display.webp",
+      "/images/products/4d9-1.webp",
+      "/images/products/4dp-1.webp"
+    ],
+    "groups": []
+  }
+}
